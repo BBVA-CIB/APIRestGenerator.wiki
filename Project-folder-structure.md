@@ -7,7 +7,7 @@ JavaProject
       |- lib -> Here is where all the dependencies must be.
       |- log -> Log files are stored in this folder.
       |- modules -> JAR files of the compiled modules are here.
-      |- static -> Here you can find some useful static files (e.g. CSS, images, fonts, ...)
+      |- static -> Here you can find some useful static files (e.g. CSS, images, ... ).
       |- LauncherGeneratorClientTypescript.xml -> Ant buildfile for TypeScript generations.
       |- LauncherGeneratorJava.xml -> Ant buildfile for base Java generations.
 ```

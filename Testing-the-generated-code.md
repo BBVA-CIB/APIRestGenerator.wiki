@@ -33,4 +33,4 @@ You can deploy this client in a single JVM.
 ```
       mvn clean install
 ```
-- Run the main method of the Launcher class. The client will test all the REST mmethod you would want to test that have been deployed in your Spring MVC or JAX-RS server.
+- Run the main method of the Launcher class. The client will test all the REST method you would want to test that have been deployed in your Spring MVC or JAX-RS server.
